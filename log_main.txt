@@ -1,0 +1,25 @@
+[seed 0] pretraining on 12000 unlabelled windows, tasks=[0, 1, 2]
+  pretext ep  1/12 loss 2.146 acc 0.122
+  pretext ep  2/12 loss 2.074 acc 0.139
+  pretext ep  3/12 loss 2.065 acc 0.155
+  pretext ep  4/12 loss 2.061 acc 0.155
+  pretext ep  5/12 loss 2.050 acc 0.160
+  pretext ep  6/12 loss 2.048 acc 0.164
+  pretext ep  7/12 loss 2.040 acc 0.173
+  pretext ep  8/12 loss 2.031 acc 0.176
+  pretext ep  9/12 loss 2.027 acc 0.177
+  pretext ep 10/12 loss 2.017 acc 0.186
+  pretext ep 11/12 loss 2.012 acc 0.188
+  pretext ep 12/12 loss 2.004 acc 0.197
+  n/class=   5 handcrafted+LR: 0.426 | random-init frozen+LR: 0.358 | TimeNet frozen+LR: 0.428 | scratch supervised: 0.388 | TimeNet fine-tuned: 0.366
+  n/class=  20 handcrafted+LR: 0.472 | random-init frozen+LR: 0.349 | TimeNet frozen+LR: 0.438 | scratch supervised: 0.398 | TimeNet fine-tuned: 0.369
+  n/class= 100 handcrafted+LR: 0.496 | random-init frozen+LR: 0.366 | TimeNet frozen+LR: 0.486 | scratch supervised: 0.441 | TimeNet fine-tuned: 0.484
+[seed 1] pretraining on 12000 unlabelled windows, tasks=[0, 1, 2]
+  n/class=   5 handcrafted+LR: 0.381 | random-init frozen+LR: 0.372 | TimeNet frozen+LR: 0.401 | scratch supervised: 0.376 | TimeNet fine-tuned: 0.358
+  n/class=  20 handcrafted+LR: 0.458 | random-init frozen+LR: 0.353 | TimeNet frozen+LR: 0.416 | scratch supervised: 0.360 | TimeNet fine-tuned: 0.387
+  n/class= 100 handcrafted+LR: 0.483 | random-init frozen+LR: 0.387 | TimeNet frozen+LR: 0.490 | scratch supervised: 0.431 | TimeNet fine-tuned: 0.469
+[seed 2] pretraining on 12000 unlabelled windows, tasks=[0, 1, 2]
+  n/class=   5 handcrafted+LR: 0.402 | random-init frozen+LR: 0.345 | TimeNet frozen+LR: 0.404 | scratch supervised: 0.383 | TimeNet fine-tuned: 0.347
+  n/class=  20 handcrafted+LR: 0.488 | random-init frozen+LR: 0.350 | TimeNet frozen+LR: 0.453 | scratch supervised: 0.405 | TimeNet fine-tuned: 0.398
+  n/class= 100 handcrafted+LR: 0.510 | random-init frozen+LR: 0.369 | TimeNet frozen+LR: 0.476 | scratch supervised: 0.431 | TimeNet fine-tuned: 0.456
+done in 469s

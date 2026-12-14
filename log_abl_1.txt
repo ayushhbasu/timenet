@@ -1,0 +1,17 @@
+[seed 0] pretraining on 12000 unlabelled windows, tasks=[1]
+  pretext ep  1/12 loss 1.851 acc 0.360
+  pretext ep  2/12 loss 0.781 acc 0.548
+  pretext ep  3/12 loss 0.680 acc 0.582
+  pretext ep  4/12 loss 0.670 acc 0.587
+  pretext ep  5/12 loss 0.662 acc 0.602
+  pretext ep  6/12 loss 0.656 acc 0.605
+  pretext ep  7/12 loss 0.654 acc 0.607
+  pretext ep  8/12 loss 0.647 acc 0.614
+  pretext ep  9/12 loss 0.643 acc 0.622
+  pretext ep 10/12 loss 0.631 acc 0.636
+  pretext ep 11/12 loss 0.621 acc 0.646
+  pretext ep 12/12 loss 0.616 acc 0.657
+  n/class=  20 handcrafted+LR: 0.472 | random-init frozen+LR: 0.349 | TimeNet frozen+LR: 0.451 | scratch supervised: 0.398 | TimeNet fine-tuned: 0.401
+[seed 1] pretraining on 12000 unlabelled windows, tasks=[1]
+  n/class=  20 handcrafted+LR: 0.458 | random-init frozen+LR: 0.353 | TimeNet frozen+LR: 0.456 | scratch supervised: 0.360 | TimeNet fine-tuned: 0.379
+done in 224s
